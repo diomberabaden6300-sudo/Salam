@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Afdal Boutique — Gestion commerciale",
+  "short_name": "Afdal Boutique",
+  "description": "Gestion de stocks, ventes et finances de Afdal Boutique.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#102B43",
+  "theme_color": "#102B43",
+  "lang": "fr",
+  "icons": [
+    { "src": "/icons/afdal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/afdal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

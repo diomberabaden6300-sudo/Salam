@@ -1,0 +1,1 @@
+Vite public directory can be created here if adding icons later.
